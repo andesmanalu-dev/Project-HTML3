@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+/* body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f9f9;
+    color: #333;
+    line-height: 1.6;
+
+} */
+body {
+    font-family: 'Times New Roman', Times, serif;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    font-size: 20px;
+
+    background-image: url("background.jpg"); /* nama file gambar */
+    /* backface-visibility:; */
+    background-size: cover;       /* gambar menutupi seluruh layar */
+    background-position: center;  /* posisi tengah */
+    background-repeat: no-repeat; /* tidak diulang */
+    background-attachment: fixed; /* efek tidak ikut scroll */
+}
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.7); /* lapisan putih transparan */
+    z-index: -1;
+}
+/* Header */
+header {
+    background-color: #00979D; /* warna khas Arduino */
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+header p {
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* Navigasi */
+nav {
+    background-color: #006d70;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+/* Dropdown */
+.dropdown {
+    display: inline-block;
+    position: inherit;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #444;
+    min-width: 180px;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px;
+}
+
+.dropdown:hover .dropdown-content {
+    display:grid;
+}
+
+/* Main */
+main {
+    padding: 30px;
+    max-width: 900px;
+    margin: auto;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+section h2 {
+    color: #00979D;
+    margin-bottom: 10px;
+}
+
+section h3 {
+    color: #066669;
+    /* margin-left: 20px; */
+    margin-bottom: 10px;
+}
+section h4 {
+    color: #0f1010;
+    /* margin-left: 20px; */
+    margin-bottom: 10px;
+}
+.indent{
+    margin-left: 20px;
+}
+/* Gambar */
+section img {
+    display: block;
+    margin: 10px auto;
+    border-radius: 10px;
+}
+
+/* List */
+ul {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+/* ol {
+    font-weight: bold;
+    margin-left: 20px;
+    margin-top: 10px;
+    font-size: 17px;
+}
+
+ol li {
+    margin-bottom: 8px;
+} */
+.code-box {
+    background-color: #24565f;
+    color: #c5e8d7;
+    padding: 20px;
+    border-radius: 10px;
+    overflow-x: auto;
+    font-family: Consolas, monospace;
+    font-size: 14px;
+}
+/* Footer */
+footer {
+    background-color: #00979D;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
